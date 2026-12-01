@@ -1761,7 +1761,8 @@ me.com
 myicloud.net
 mylcloud.net
 wwwicloud.com
-www-cdn.icloud.com.akadns.net
+icloud.com.akadns.net
+icloud.com.edgekey.net
 12diasdepresentesdeitunes.com
 12diasderegalosdeitunes.cl
 12diasderegalosdeitunes.co
@@ -2537,10 +2538,14 @@ xn--hxtr4rozx.xn--czr694b # 苹果店.商标
 xn--kput3imi374g.xn--hxt814e # 苹果手机.网店
 xn--ohq11k7pl25iyo8a.cn
 xn--ruq8a011kt6y.xn--hxt814e # 苹果保修.网店
+apple-support.akadns.net
 apple.com.akadns.net
-configuration-lb.ls-apple.com.akadns.net
-push-apple.com.akadns.net
+apple.com.edgekey.net
+cdn-apple.com.akadns.net
 courier-push-apple.com.akadns.net
+ls-apple.com.akadns.net
+origin-apple.com.akadns.net
+push-apple.com.akadns.net
 captive.apple.com
 amp-api-edge.apps.apple.com
 amp-api-search-edge.apps.apple.com
@@ -3791,6 +3796,7 @@ trackingprd.hwwt8.com
 trackserver.shuxinyc.com
 cctv.cn
 cctv.com
+cctv.com.cn
 cctv4g.com
 cctvlib.cn
 cctvlib.com.cn
@@ -3803,6 +3809,7 @@ chinaepg.cn
 chinalive.com
 chinaott.com
 citv.net.cn
+cmgadx.com
 cnms.net.cn
 cntv.cn
 cntv.com.cn
@@ -3822,16 +3829,17 @@ olympicchannelchina.cn
 ottcn.com
 tvcc.cn
 tvcc.com.cn
-xn--fiq53l6wcx3kp9bc7joo6apn8a.cn # 中国广播电视总台.cn
-xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s # 中国广播电视总台.中国
-xn--fiq53l90et9fpncc7joo6apn8a.cn # 中央广播电视总台.cn
-xn--kprv4ewxfr9cpxcc7joo6apn8a.cn # 国家广播电视总台.cn
-xn--kprv4ewxfr9cpxcc7joo6apn8a.xn--fiqs8s # 国家广播电视总台.中国
 yangshipin.cn
+yspapp.cn
 zggbdszt.cn
 zggbdszt.com.cn
 zggbdszt.net.cn
 zygbdszt.net.cn
+xn--fiq53l6wcx3kp9bc7joo6apn8a.cn          # 中国广播电视总台.cn
+xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s  # 中国广播电视总台.中国
+xn--fiq53l90et9fpncc7joo6apn8a.cn          # 中央广播电视总台.cn
+xn--kprv4ewxfr9cpxcc7joo6apn8a.cn          # 国家广播电视总台.cn
+xn--kprv4ewxfr9cpxcc7joo6apn8a.xn--fiqs8s  # 国家广播电视总台.中国
 ad.cctv.com
 abc-studios.com
 abc.com
@@ -7921,6 +7929,7 @@ yun
 360-jr.com
 360chou.com
 360daikuan.com
+360dlcdn.com
 360huzhubao.com
 360jie.com
 360jinrong.net
@@ -7946,6 +7955,7 @@ yun
 anquanke.com
 appjiagu.com
 baomitu.com
+dhrest.com
 dhsvc.cn
 haoso.com
 haosou.com
@@ -7982,9 +7992,12 @@ urlqh.cn
 wukongsafe.cn
 xiaoluyouxuan.com
 xiaoluzhidian.com
-xjietiao.com
 youhua.com
 yunpan.cn
+360shuke.com
+qifu.com
+qifu.tech
+xjietiao.com
 beifangsl.cn
 zhaomi.cn
 zhaomishijie.com
