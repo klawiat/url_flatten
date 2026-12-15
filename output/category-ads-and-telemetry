@@ -296,6 +296,7 @@ lingxigames.com
 alibabadns.com
 alicdn.com
 alicloudapi.com
+alicloudccp.com
 alidayu.com
 alidns.com
 aligfwaf.com
@@ -382,7 +383,6 @@ atanx2.alicdn.com
 baichuan-sdk.alicdn.com
 nbsdk-baichuan.alicdn.com
 tce.alicdn.com
-alicloudccp.com
 alipan.com
 aliyundrive.cloud
 aliyundrive.com
@@ -4426,6 +4426,7 @@ googlevideo.com
 wide-youtube.l.google.com
 withyoutube.com
 youtu.be
+youtube-3rd-party.com
 youtube-nocookie.com
 youtube-ui.l.google.com
 youtube.ae
@@ -5106,6 +5107,7 @@ doubleclick-cn.net
 doubleclick.cn
 doubleclick.com
 doubleclick.net
+doubleclick.ne.jp
 fcmatch.google.com
 google-analytics-cn.com
 google-analytics.com
@@ -9316,7 +9318,6 @@ zuoyebang.com
 zybang.com
 kuaiduizuoye.com
 syh.zybang.com
-51.la
 51y5.net
 a.adtng.com
 aaxads.com
@@ -9334,7 +9335,6 @@ cdn.banclip.com
 cfts1tifqr.com
 contentabc.com
 cretgate.com
-data.flurry.com
 decide.mixpanel.com
 emogi.com
 ero-advertising.com
@@ -9846,3 +9846,5 @@ xoom.net.cn
 xoom.us
 xoomcom.com
 venmo.s3.amazonaws.com
+51.la
+flurry.com

@@ -2291,7 +2291,6 @@ dns.iqiyi.com
 dns.qiyipic.iqiyi.com
 doh.iqiyi.com
 hdns.ksyun.com
-kuaishou.httpdns.pro
 httpdns.meituan.com
 httpdnsmultiapivip.meituan.com
 httpdnsvip.meituan.com
@@ -2305,6 +2304,7 @@ httpdns.ocloud.oppomobile.com
 dns.weixin.qq.com
 dns.weixin.qq.com.cn
 httpdns.kg.qq.com
+httpdns.pro
 httpdns.ocloud.heytapmobi.com
 httpdns.push.heytapmobi.com
 apidns.kwd.inkuai.com
@@ -2318,7 +2318,6 @@ httpdns.cctv.com
 httpdns.danuoyi.tbcache.com
 httpdns.gslb.yy.com
 httpdns.kwd.inkuai.com
-httpdns.pro
 httpdns.volcengineapi.com
 httpdns.yunxindns.com
 httpdns.zhihu.com
@@ -4506,7 +4505,6 @@ guaiku.com
 116cd.net
 anxia.com
 sq.cc
-alicloudccp.com
 alipan.com
 aliyundrive.cloud
 aliyundrive.com
@@ -4947,6 +4945,7 @@ status.alibabacloud.com
 alibabadns.com
 alicdn.com
 alicloudapi.com
+alicloudccp.com
 alidayu.com
 alidns.com
 aligfwaf.com
@@ -7600,7 +7599,6 @@ ycrx360.com
 84399.com
 885.com
 8m2.net
-900.la
 900cha.com # 冀ICP备2024081752号-2
 917.com
 91danji.com

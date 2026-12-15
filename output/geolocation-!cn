@@ -237,6 +237,7 @@ syntx.ai
 talkai.info
 tapnow.ai
 tripo3d.ai
+undetectable.ai
 pubmatic.com
 pubmatic.co.jp
 taboola.com
@@ -7596,6 +7597,7 @@ googlevideo.com
 wide-youtube.l.google.com
 withyoutube.com
 youtu.be
+youtube-3rd-party.com
 youtube-nocookie.com
 youtube-ui.l.google.com
 youtube.ae
@@ -17566,7 +17568,7 @@ notion.site
 notion.so
 notionusercontent.com
 okaapps.com
-||*(.+.)*zh.okaapps.com*
+zh.okaapps.com
 opencollective.com
 omaps.app
 organicmaps.app
@@ -19322,6 +19324,7 @@ doubleclick-cn.net
 doubleclick.cn
 doubleclick.com
 doubleclick.net
+doubleclick.ne.jp
 fcmatch.google.com
 google-analytics-cn.com
 google-analytics.com
@@ -24783,9 +24786,14 @@ tele2.ru
 boringcompany.com
 timeweb.cloud
 timeweb.com
+timeweb.org
 timeweb.tech
 timewebcloud.kz
+tw1.ru
+tw1.su
+twc1.net
 twcstorage.ru
+webtm.ru
 internetdownloadmanager.com
 registeridm.com
 tonec.com
