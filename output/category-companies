@@ -438,6 +438,7 @@ appsgenaiserver-pa.clients.google.com
 appsgenaiserver-pa.clients6.google.com
 appsgenaiserver-pa.googleapis.com
 g.ai
+google.ai
 cloudaicompanion.googleapis.com
 cloudcode-pa.googleapis.com
 daily-cloudcode-pa.googleapis.com
@@ -3260,6 +3261,7 @@ amp-api.apps.apple.com
 api-edge.apps.apple.com
 communities.apple.com
 configuration.ls.apple.com
+device-config.pcms.apple.com
 discussionschinese.apple.com
 fides-pol.apple.com
 gspe12-cn-ssl.ls.apple.com
@@ -6688,6 +6690,7 @@ azurecosmosdb.info
 azurecosmosdb.net
 azurecr-test.cn
 azurecr.cn
+azurecr.io
 azuredatabricks.net
 azuredevopslaunch.com
 azuredigitaltwin.com
@@ -6730,7 +6733,7 @@ cosmosdb.net
 devopsms.com
 gotcosmos.com
 hdinsightservices.cn
-in.applicationinsights.azure.com
+int-azure-api.net
 management-azure-devices-int.net
 management-azure-devices-provisioning.cn
 management-azure-devices.cn
@@ -6785,8 +6788,6 @@ azchcdnr.com
 azchcdns.com
 azure.microsoft.com
 azuremarketplace.microsoft.com
-dc.applicationinsights.azure.com
-live.applicationinsights.azure.com
 azure-dns.cn
 azure-dns.com
 azure-dns.info
@@ -6802,6 +6803,7 @@ azure-dns-7.cn
 azure-dns-8.cn
 azure-dns-9.cn
 azure-dns-10.cn
+applicationinsights.azure.com
 bing
 bing.com
 bing.com.cn
@@ -6887,26 +6889,7 @@ github-production-repository-file-5c1aeb.s3.amazonaws.com
 github-production-repository-image-32fea6.s3.amazonaws.com
 github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
 github-production-user-asset-6210df.s3.amazonaws.com
-productionresultssa0.blob.core.windows.net
-productionresultssa1.blob.core.windows.net
-productionresultssa2.blob.core.windows.net
-productionresultssa3.blob.core.windows.net
-productionresultssa4.blob.core.windows.net
-productionresultssa5.blob.core.windows.net
-productionresultssa6.blob.core.windows.net
-productionresultssa7.blob.core.windows.net
-productionresultssa8.blob.core.windows.net
-productionresultssa9.blob.core.windows.net
-productionresultssa10.blob.core.windows.net
-productionresultssa11.blob.core.windows.net
-productionresultssa12.blob.core.windows.net
-productionresultssa13.blob.core.windows.net
-productionresultssa14.blob.core.windows.net
-productionresultssa15.blob.core.windows.net
-productionresultssa16.blob.core.windows.net
-productionresultssa17.blob.core.windows.net
-productionresultssa18.blob.core.windows.net
-productionresultssa19.blob.core.windows.net
+||*productionresultssad+.blob.core.windows.net*
 cafe.github.com
 collector.github.com
 adaptivecards.io
@@ -7337,6 +7320,7 @@ vsallin.net
 wbd.ms
 what-fan.net
 windows-int.net
+windows-ppe.net
 windows.com
 windows.net
 windows.nl
@@ -7881,6 +7865,7 @@ rzr.to
 reg.cloud
 reg.com
 reg.ru
+regprivate.ru
 restream-media.net
 restream.ru
 more.tv
@@ -8143,6 +8128,8 @@ spacemail.com
 spaceship.com
 st.com
 stmicroelectronics.com.cn
+suno.ai
+suno.com
 gofile.me
 quickconnect.to
 synology.com

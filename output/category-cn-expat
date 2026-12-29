@@ -141,6 +141,8 @@ oss-me-east-1.aliyuncs.com
 oss-us-east-1.aliyuncs.com
 oss-us-west-1.aliyuncs.com
 registry.aliyuncs.com
+cn-beijing.maas.aliyuncs.com
+dashscope.aliyuncs.com
 acjs.aliyun.com
 adash-emas.cn-hangzhou.aliyuncs.com
 adash.man.aliyuncs.com
@@ -645,6 +647,7 @@ building.fun
 instreet.com
 doubao-dev.com
 doubao.com
+doubao.link
 doubaoapps.com
 doubaocdn.com
 hi-butterfly.cn
@@ -1280,7 +1283,9 @@ vlabstatic.com
 vlabvod.com
 capcut.cn
 capcut.com
+capcutapi.com
 capcutcdn-us.com
+capcutstatic.com
 toutiao.com
 toutiaoapi.com
 toutiaocdn.com

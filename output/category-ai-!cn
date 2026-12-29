@@ -81,6 +81,7 @@ appsgenaiserver-pa.clients.google.com
 appsgenaiserver-pa.clients6.google.com
 appsgenaiserver-pa.googleapis.com
 g.ai
+google.ai
 cloudaicompanion.googleapis.com
 cloudcode-pa.googleapis.com
 daily-cloudcode-pa.googleapis.com
@@ -169,6 +170,8 @@ ppl-ai-file-upload.s3.amazonaws.com
 pplx-res.cloudinary.com
 poe.com
 poecdn.net
+suno.ai
+suno.com
 codeium.com
 codeiumdata.com
 windsurf.build
@@ -204,8 +207,6 @@ kling.ai
 lovable.app
 lovable.dev
 lovableproject.com
-suno.ai
-suno.com
 v0.app
 v0.dev
 agentclientprotocol.com

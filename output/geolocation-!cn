@@ -81,6 +81,7 @@ appsgenaiserver-pa.clients.google.com
 appsgenaiserver-pa.clients6.google.com
 appsgenaiserver-pa.googleapis.com
 g.ai
+google.ai
 cloudaicompanion.googleapis.com
 cloudcode-pa.googleapis.com
 daily-cloudcode-pa.googleapis.com
@@ -169,6 +170,8 @@ ppl-ai-file-upload.s3.amazonaws.com
 pplx-res.cloudinary.com
 poe.com
 poecdn.net
+suno.ai
+suno.com
 codeium.com
 codeiumdata.com
 windsurf.build
@@ -204,8 +207,6 @@ kling.ai
 lovable.app
 lovable.dev
 lovableproject.com
-suno.ai
-suno.com
 v0.app
 v0.dev
 agentclientprotocol.com
@@ -3431,6 +3432,7 @@ contest.com
 fragment.com
 graph.org
 quiz.directory
+stel.com
 t.me
 tdesktop.com
 telega.one
@@ -3680,6 +3682,7 @@ mexc.co
 mexc.com
 mexcsensors.com
 mytokenapi.com
+nano.org
 nodereal.io
 oasis.io
 onemoment.cc
@@ -6063,6 +6066,7 @@ insights-collector.gog.com
 genshinimpact.com
 honkaiimpact3.com
 honkaistarrail.com
+starrails.com
 hoyo.link
 hoyolab.com
 hoyoverse.com
@@ -7540,6 +7544,10 @@ roovza-launches.appsflyersdk.com
 roovza.inapps.appsflyersdk.com
 roovza.launches.appsflyersdk.com
 roovza.skadsdk.appsflyersdk.com
+ads-api.tiktok.com
+ads-sg.tiktok.com
+ads.tiktok.com
+analytics-sg.tiktok.com
 analytics.tiktok.com
 themoviedb.org
 tmdb.org
@@ -8082,6 +8090,9 @@ rutracker.wiki
 rutrk.org
 soyjak.party
 soyjak.st
+v2ex.co
+v2ex.com
+v2ex.pro
 xda-cdn.com
 xda-developers.com
 xdaforums.com
@@ -8102,8 +8113,6 @@ questionablequesting.com
 safechat.com
 sis001.com
 spacebattles.com
-v2ex.co
-v2ex.com
 bsky.app
 bsky.network
 bsky.social
@@ -8660,7 +8669,6 @@ twitpic.com
 twitter.biz
 twitter.com
 twitter.jp
-twitter.map.fastly.net
 twittercommunity.com
 twitterflightschool.com
 twitterinc.com
@@ -8672,6 +8680,9 @@ twttr.net
 twvid.com
 vine.co
 x.com
+twitter.map.fastly.net
+ads-api.twitter.com
+o30969.ingest.us.sentry.io
 mvk.com
 vk.cc
 vk.com
@@ -8727,10 +8738,12 @@ vkpay.ru
 fansly.com
 onlyfans.com
 truthsocial.com
+alive.bar
 joinmastodon.org
 mastodon.online
 mastodon.social
 pawoo.net
+utopia.cool
 9to5google.com
 9to5mac.com
 9to5terminal.com
@@ -17827,13 +17840,14 @@ ubuntu.net
 ubuntuforums.org
 ubuntu-touch.io
 canonical.com
+azurecr.cn
 azurecr.io
 docker.io
 ecr.aws
 gcr.io
 ghcr.io
-mcr.microsoft.com
 quay.io
+mcr.microsoft.com
 registry.gitlab.com
 registry.k8s.io
 ||+.dkr.ecr.[^.]+.amazonaws.com
@@ -17989,26 +18003,7 @@ github-production-repository-file-5c1aeb.s3.amazonaws.com
 github-production-repository-image-32fea6.s3.amazonaws.com
 github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
 github-production-user-asset-6210df.s3.amazonaws.com
-productionresultssa0.blob.core.windows.net
-productionresultssa1.blob.core.windows.net
-productionresultssa2.blob.core.windows.net
-productionresultssa3.blob.core.windows.net
-productionresultssa4.blob.core.windows.net
-productionresultssa5.blob.core.windows.net
-productionresultssa6.blob.core.windows.net
-productionresultssa7.blob.core.windows.net
-productionresultssa8.blob.core.windows.net
-productionresultssa9.blob.core.windows.net
-productionresultssa10.blob.core.windows.net
-productionresultssa11.blob.core.windows.net
-productionresultssa12.blob.core.windows.net
-productionresultssa13.blob.core.windows.net
-productionresultssa14.blob.core.windows.net
-productionresultssa15.blob.core.windows.net
-productionresultssa16.blob.core.windows.net
-productionresultssa17.blob.core.windows.net
-productionresultssa18.blob.core.windows.net
-productionresultssa19.blob.core.windows.net
+||*productionresultssad+.blob.core.windows.net*
 cafe.github.com
 collector.github.com
 github1s.com
@@ -18352,6 +18347,8 @@ wordpress.tv
 wp-themes.com
 wp.com
 wpvip.com
+stats.wordpress.com
+stats.wp.com
 adventofcode.com
 almalinux.org
 alpinelinux.org
@@ -21129,6 +21126,7 @@ amp-api.apps.apple.com
 api-edge.apps.apple.com
 communities.apple.com
 configuration.ls.apple.com
+device-config.pcms.apple.com
 discussionschinese.apple.com
 fides-pol.apple.com
 gspe12-cn-ssl.ls.apple.com
@@ -23711,7 +23709,6 @@ azurecosmosdb.com
 azurecosmosdb.info
 azurecosmosdb.net
 azurecr-test.cn
-azurecr.cn
 azuredatabricks.net
 azuredevopslaunch.com
 azuredigitaltwin.com
@@ -23753,7 +23750,7 @@ cosmosdb.net
 devopsms.com
 gotcosmos.com
 hdinsightservices.cn
-in.applicationinsights.azure.com
+int-azure-api.net
 management-azure-devices-int.net
 management-azure-devices-provisioning.cn
 management-azure-devices.cn
@@ -23808,8 +23805,6 @@ azchcdnr.com
 azchcdns.com
 azure.microsoft.com
 azuremarketplace.microsoft.com
-dc.applicationinsights.azure.com
-live.applicationinsights.azure.com
 azure-dns.cn
 azure-dns.com
 azure-dns.info
@@ -23825,6 +23820,7 @@ azure-dns-7.cn
 azure-dns-8.cn
 azure-dns-9.cn
 azure-dns-10.cn
+applicationinsights.azure.com
 bing
 bing.com
 bing.com.cn
@@ -24152,6 +24148,7 @@ vsallin.net
 wbd.ms
 what-fan.net
 windows-int.net
+windows-ppe.net
 windows.com
 windows.net
 windows.nl
@@ -24598,6 +24595,7 @@ rzr.to
 reg.cloud
 reg.com
 reg.ru
+regprivate.ru
 azbukainterneta.ru
 o7.com
 onlime.ru

@@ -374,6 +374,8 @@ oss-me-east-1.aliyuncs.com
 oss-us-east-1.aliyuncs.com
 oss-us-west-1.aliyuncs.com
 registry.aliyuncs.com
+cn-beijing.maas.aliyuncs.com
+dashscope.aliyuncs.com
 acjs.aliyun.com
 adash-emas.cn-hangzhou.aliyuncs.com
 adash.man.aliyuncs.com
@@ -2555,6 +2557,7 @@ amp-api.apps.apple.com
 api-edge.apps.apple.com
 communities.apple.com
 configuration.ls.apple.com
+device-config.pcms.apple.com
 discussionschinese.apple.com
 fides-pol.apple.com
 gspe12-cn-ssl.ls.apple.com
@@ -2714,6 +2717,7 @@ avito.tech
 stats.avito.ru
 baidu
 91.com
+aipage.cn
 aipage.com
 antpcdn.com
 apollo.auto
@@ -2729,6 +2733,7 @@ baidubcr.com
 baiducontent.com
 baidupcs.com
 baidustatic.com
+baiduyijian.com
 baiduyuncdn.cn
 baiduyuncdn.com
 baiduyuncdn.net
@@ -2738,6 +2743,7 @@ bce-cdn.cn
 bce-cdn.com
 bce-cdn.net
 bcebos.com
+bcehost.com
 bcelive.com
 bdcloudapi.com
 bdimg.com
@@ -2750,6 +2756,7 @@ bdydns.cn
 bdydns.com
 bdydns.net
 chuanke.com
+cysuo.com
 dlnel.com
 dlnel.org
 duapp.com
@@ -2866,6 +2873,7 @@ building.fun
 instreet.com
 doubao-dev.com
 doubao.com
+doubao.link
 doubaoapps.com
 doubaocdn.com
 hi-butterfly.cn
@@ -3501,7 +3509,9 @@ vlabstatic.com
 vlabvod.com
 capcut.cn
 capcut.com
+capcutapi.com
 capcutcdn-us.com
+capcutstatic.com
 toutiao.com
 toutiaoapi.com
 toutiaocdn.com
@@ -4259,6 +4269,7 @@ appsgenaiserver-pa.clients.google.com
 appsgenaiserver-pa.clients6.google.com
 appsgenaiserver-pa.googleapis.com
 g.ai
+google.ai
 cloudaicompanion.googleapis.com
 cloudcode-pa.googleapis.com
 daily-cloudcode-pa.googleapis.com
@@ -6860,6 +6871,7 @@ azurecosmosdb.info
 azurecosmosdb.net
 azurecr-test.cn
 azurecr.cn
+azurecr.io
 azuredatabricks.net
 azuredevopslaunch.com
 azuredigitaltwin.com
@@ -6902,7 +6914,7 @@ cosmosdb.net
 devopsms.com
 gotcosmos.com
 hdinsightservices.cn
-in.applicationinsights.azure.com
+int-azure-api.net
 management-azure-devices-int.net
 management-azure-devices-provisioning.cn
 management-azure-devices.cn
@@ -6957,8 +6969,6 @@ azchcdnr.com
 azchcdns.com
 azure.microsoft.com
 azuremarketplace.microsoft.com
-dc.applicationinsights.azure.com
-live.applicationinsights.azure.com
 azure-dns.cn
 azure-dns.com
 azure-dns.info
@@ -6974,6 +6984,7 @@ azure-dns-7.cn
 azure-dns-8.cn
 azure-dns-9.cn
 azure-dns-10.cn
+applicationinsights.azure.com
 bing
 bing.com
 bing.com.cn
@@ -7059,26 +7070,7 @@ github-production-repository-file-5c1aeb.s3.amazonaws.com
 github-production-repository-image-32fea6.s3.amazonaws.com
 github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
 github-production-user-asset-6210df.s3.amazonaws.com
-productionresultssa0.blob.core.windows.net
-productionresultssa1.blob.core.windows.net
-productionresultssa2.blob.core.windows.net
-productionresultssa3.blob.core.windows.net
-productionresultssa4.blob.core.windows.net
-productionresultssa5.blob.core.windows.net
-productionresultssa6.blob.core.windows.net
-productionresultssa7.blob.core.windows.net
-productionresultssa8.blob.core.windows.net
-productionresultssa9.blob.core.windows.net
-productionresultssa10.blob.core.windows.net
-productionresultssa11.blob.core.windows.net
-productionresultssa12.blob.core.windows.net
-productionresultssa13.blob.core.windows.net
-productionresultssa14.blob.core.windows.net
-productionresultssa15.blob.core.windows.net
-productionresultssa16.blob.core.windows.net
-productionresultssa17.blob.core.windows.net
-productionresultssa18.blob.core.windows.net
-productionresultssa19.blob.core.windows.net
+||*productionresultssad+.blob.core.windows.net*
 cafe.github.com
 collector.github.com
 adaptivecards.io
@@ -7509,6 +7501,7 @@ vsallin.net
 wbd.ms
 what-fan.net
 windows-int.net
+windows-ppe.net
 windows.com
 windows.net
 windows.nl
@@ -7588,6 +7581,7 @@ windbg.download.prss.microsoft.com
 genshinimpact.com
 honkaiimpact3.com
 honkaistarrail.com
+starrails.com
 hoyo.link
 hoyolab.com
 hoyoverse.com
@@ -8720,7 +8714,6 @@ twitpic.com
 twitter.biz
 twitter.com
 twitter.jp
-twitter.map.fastly.net
 twittercommunity.com
 twitterflightschool.com
 twitterinc.com
@@ -8732,6 +8725,9 @@ twttr.net
 twvid.com
 vine.co
 x.com
+twitter.map.fastly.net
+ads-api.twitter.com
+o30969.ingest.us.sentry.io
 unity.com
 unity3d.com
 vivox.com
@@ -9392,7 +9388,6 @@ realsrv.com
 s4yxaqyq95.com
 shhs-ydd8x2.yjrmss.cn
 ssp.api.tappx.com
-static.hotjar.com
 static.javhd.com
 tm-banners.gamingadult.com
 trafficfactory.biz
@@ -9406,7 +9401,6 @@ click.ali213.net
 pbmp.ali213.net
 applovin.com
 applvn.com
-appsflyersdk.com
 mlog.hiido.com
 ylog.hiido.com
 ad.hpplay.cn
@@ -9457,12 +9451,6 @@ adjust.world
 clearbit.com
 clearbitjs.com
 clearbitscripts.com
-datayi.cn
-gio.ren
-giocdn.com
-growin.cn
-growingio.cn
-growingio.com
 ogury.co
 ogury.com
 presage.io
@@ -9473,14 +9461,6 @@ openxenterprise.com
 openxmarket.asia
 pubmatic.com
 pubmatic.co.jp
-segment.com
-segment.io
-segmenthub.com
-segmentify.com
-getsentry.com
-sentry.dev
-sentry.io
-sentry-cdn.com
 ssacdn.com
 supersonic.com
 supersonicads.com
