@@ -2021,6 +2021,7 @@ mc.yandex.net
 mc.yango.com
 pixel.yandex.com
 report.ap.yandex-net.ru
+alfa.fp.f6.security
 alfa.me
 alfabank.ru
 alfabank.sale
@@ -2217,6 +2218,7 @@ vneshtbank.ru
 vtb-direct.com
 vtb-grants.fut.ru
 vtb.com
+vtb.fp.f6.security
 vtb.ru
 vtbbo.ru
 vtbglobalperspectives.com
@@ -2476,6 +2478,8 @@ yadro.ru
 apptrackpets.com           # Pet GPS tracker service (Yandex Cloud, reg.ru)
 bonuscake.ru               # Bonus Cake, loyalty rewards aggregator
 eventtrace.ru              # Bonus Cake mirror
+f6.ru                      # Russian Cybersecurity Company
+f6.security                # Russian Cybersecurity Company
 foto-planeta.com           # Photo encyclopedia of settlements
 litres.ru                  # E-book and audiobook service
 megabitus.com              # Russian internet connection quality measurement service
